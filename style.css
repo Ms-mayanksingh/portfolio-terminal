@@ -1,0 +1,28 @@
+body {
+  background-color: rgb(0, 16, 0);
+}
+
+.heading{
+  text-align: center;
+  font-size: 15px;
+  color: grey;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+.root{
+  color: rgb(0, 255, 0);
+  font-size: 15px;
+}
+  
+.input{
+  background-color: transparent;
+  border: none;
+  outline: none;
+  color:white;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 15px;
+  caret-color: rgb(0, 255, 0);
+  width: 83%;
+}
+
+
