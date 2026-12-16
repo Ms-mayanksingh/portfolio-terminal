@@ -13,7 +13,7 @@ body {
   color: rgb(0, 255, 0);
   font-size: 15px;
 }
-  
+
 .input{
   background-color: transparent;
   border: none;
@@ -25,4 +25,36 @@ body {
   width: 83%;
 }
 
+.output{
+  margin-top: 15px;
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: white;
+  font-family: 'Courier New', Courier, monospace;
+}
 
+.cmd {
+  display: inline-block;
+  width: 120px;
+  color: greenyellow;
+}
+
+.cmd:hover{
+  color:purple
+}
+
+.name{
+  color:greenyellow;
+}
+
+.name:hover{
+  color:purple;
+}
+
+.links{
+  color:yellow
+}
+
+.links:hover{
+  color:purple;
+}
