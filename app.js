@@ -51,8 +51,8 @@ function run(value){
     else if(value === 'about'){
         const nwElement = document.createElement('div');
         nwElement.innerHTML = `Hi! I am <span class="name">Mayank Singh</span>, a 2nd-year student currently pursuing an undergraduate 
-        degree in CSE from NIT Calicut. I define myself as more of a person who is interested in building things 
-        instead of jotting down on paper all day.` 
+        degree in CSE from NIT Calicut. I am more of a hands-on builder than a textbook learner—I like getting 
+        my hands dirty with code and actually making things work` 
         nwElement.classList.add('output');
         cmdB.append(nwElement);
     }
@@ -84,12 +84,12 @@ function run(value){
         const nwElement = document.createElement('ul');
         nwElement.innerHTML = `
         <li><span class="name">Changemaker: AI for Good Hackathon — 10-Member Team</span> My very first hackathon. 
-        We cleared the idea submission stage and got the chance to build an MVP. Even though I vibe-coded mostly
-        , getting thrown into the deep end was the exact kickstart I needed to get into development.</li>
+        We cleared the idea submission stage and got the chance to build an MVP. Even though I vibe-coded mostly, 
+        but that was the exact kickstart I needed to get into development.</li>
         <li><span class="name">Adobe University Hackathon — 3-Member Team</span> Cleared the online assessment 
         round alongside two teammates.</li>
         <li><span class="name">Gridlock Hackathon 2.0 — 4-Member Team</span> Worked in a four-person team where 
-        I picked up practical experience and learned a lot about Exploratory Data Analysis (EDA) and supervised 
+        I picked up practical experience on ml and learned a lot about Exploratory Data Analysis (EDA) and supervised 
         learning.</li>
         <li><span class="name">IEEE NITC Website — Web Development Contributor</span> Made a small contribution 
         to the web development of the IEEE NITC website. It gave me firsthand exposure to contributing to a 
