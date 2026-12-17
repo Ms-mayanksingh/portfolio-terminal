@@ -51,7 +51,7 @@ function run(value){
     else if(value === 'about'){
         const nwElement = document.createElement('div');
         nwElement.innerHTML = `Hi! I am <span class="name">Mayank Singh</span>, a 2nd-year student currently pursuing an undergraduate 
-        degree in CSE from NIT Calicut. I am more of a hands-on builder than a textbook learner—I like getting 
+        degree in CSE from NIT Calicut. I am more of a hands-on builder than a textbook learner, I like getting 
         my hands dirty with code and actually making things work` 
         nwElement.classList.add('output');
         cmdB.append(nwElement);
