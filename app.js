@@ -16,7 +16,8 @@ function run(value){
         <li><span class="cmd">experience</span> Work history and education</li>
         <li><span class="cmd">contact</span> Email, GitHub, and LinkedIn links</li>
         <li><span class="cmd">clear</span> Clear the terminal screen</li>
-        <li><span class="cmd">help</span> Show this help menu</li>`
+        <li><span class="cmd">help</span> Show this help menu</li>
+        <li><span class="cmd">auto</span> Run all commands</li>`;
         nwElement.classList.add('output');
         cmdB.append(nwElement);
     }
@@ -98,8 +99,8 @@ function run(value){
         nwElement.style.removeProperty('display');
         cmdB.append(nwElement);
     }
-    if(value === 'auto'){
-        const inp = ['about','skills','experience','projects','contact']
+    else if(value === 'auto'){
+        const inp = ['about','skills','projects','experience','contact']
         for (const i of inp){
             run(i);
         }
